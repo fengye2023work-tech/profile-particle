@@ -34,7 +34,7 @@ function setup() {
   // Define colors
   //blobColor = color(0, 50, 200); // Vibrant blue
   blobColor = color(0, 0, 0);
-  bgColor = color(255, 255, 255); // Off-white paper look
+  bgColor = color(245, 245, 245); // Off-white paper look
 
   // 1. Calculate Aspect Ratio and Resize Image
   // We resize the image *down* to the grid resolution. 
